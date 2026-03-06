@@ -75,13 +75,13 @@ search:
 ### Option 1: clone into the global OpenClaw extensions folder
 
 ```bash
-git clone https://github.com/barrontang/searxing-tool-for-openclaw.git ~/.openclaw/extensions/searxing-tool-for-openclaw
+git clone https://github.com/barrontang/searxng-tool-for-openclaw.git ~/.openclaw/extensions/searxng-tool-for-openclaw
 ```
 
 ### Option 2: clone into a workspace-local OpenClaw extensions folder
 
 ```bash
-git clone https://github.com/barrontang/searxing-tool-for-openclaw.git .openclaw/extensions/searxing-tool-for-openclaw
+git clone https://github.com/barrontang/searxng-tool-for-openclaw.git .openclaw/extensions/searxng-tool-for-openclaw
 ```
 
 ---
@@ -99,7 +99,7 @@ Add this to your OpenClaw config:
   "plugins": {
     "load": {
       "paths": [
-        "/absolute/path/to/searxing-tool-for-openclaw"
+        "/absolute/path/to/searxng-tool-for-openclaw"
       ]
     },
     "entries": {
@@ -119,7 +119,7 @@ Add this to your OpenClaw config:
 }
 ```
 
-Replace `/absolute/path/to/searxing-tool-for-openclaw` with the real clone path on your machine.
+Replace `/absolute/path/to/searxng-tool-for-openclaw` with the real clone path on your machine.
 
 If you use a different tool profile, keep `searxng-tool` inside `tools.alsoAllow` or allow `group:plugins`.
 

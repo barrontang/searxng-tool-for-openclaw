@@ -1,5 +1,5 @@
 {
-  "name": "searxing-tool-for-openclaw",
+  "name": "searxng-tool-for-openclaw",
   "version": "0.1.0",
   "type": "module",
   "description": "OpenClaw plugin that adds a SearXNG-powered web search tool with no search API keys and no per-query cost.",
@@ -11,13 +11,13 @@
     "agent-tools",
     "self-hosted"
   ],
-  "homepage": "https://github.com/barrontang/searxing-tool-for-openclaw",
+  "homepage": "https://github.com/barrontang/searxng-tool-for-openclaw",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/barrontang/searxing-tool-for-openclaw.git"
+    "url": "git+https://github.com/barrontang/searxng-tool-for-openclaw.git"
   },
   "bugs": {
-    "url": "https://github.com/barrontang/searxing-tool-for-openclaw/issues"
+    "url": "https://github.com/barrontang/searxng-tool-for-openclaw/issues"
   },
   "license": "MIT",
   "openclaw": {
