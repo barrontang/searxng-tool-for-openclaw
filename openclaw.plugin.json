@@ -1,0 +1,64 @@
+{
+  "id": "searxng-tool",
+  "name": "SearXNG Tool",
+  "description": "Give OpenClaw agents a SearXNG-powered search tool without search engine API fees.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "baseUrl": {
+        "type": "string",
+        "description": "Base URL for your SearXNG instance.",
+        "default": "http://127.0.0.1:8888"
+      },
+      "timeoutSeconds": {
+        "type": "number",
+        "minimum": 1,
+        "maximum": 120,
+        "description": "HTTP timeout for SearXNG requests.",
+        "default": 20
+      },
+      "maxResults": {
+        "type": "number",
+        "minimum": 1,
+        "maximum": 50,
+        "description": "Default max number of results returned.",
+        "default": 8
+      },
+      "defaultLanguage": {
+        "type": "string",
+        "description": "Optional default SearXNG language code, for example en or auto."
+      },
+      "defaultCategories": {
+        "type": "string",
+        "description": "Optional default categories, comma-separated, for example general,it or news."
+      },
+      "defaultSafeSearch": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 2,
+        "description": "Default safe_search value: 0 none, 1 moderate, 2 strict."
+      }
+    }
+  },
+  "uiHints": {
+    "baseUrl": {
+      "label": "SearXNG Base URL"
+    },
+    "timeoutSeconds": {
+      "label": "Timeout (sec)"
+    },
+    "maxResults": {
+      "label": "Default Max Results"
+    },
+    "defaultLanguage": {
+      "label": "Default Language"
+    },
+    "defaultCategories": {
+      "label": "Default Categories"
+    },
+    "defaultSafeSearch": {
+      "label": "Default Safe Search"
+    }
+  }
+}
