@@ -72,13 +72,31 @@ search:
 
 ## Install
 
-### Option 1: clone into the global OpenClaw extensions folder
+### Option 1: install from npm through OpenClaw
+
+Once this package is published, OpenClaw can install it directly from npm:
+
+```bash
+openclaw plugins install searxng-tool-for-openclaw
+```
+
+### Option 2: install with npx
+
+The package also exposes an installer binary so you can install it straight from `npx`:
+
+```bash
+npx searxng-tool-for-openclaw install
+```
+
+That command runs `openclaw plugins install <package>` for you and falls back to `npx openclaw@latest` if `openclaw` is not already on your `PATH`.
+
+### Option 3: clone into the global OpenClaw extensions folder
 
 ```bash
 git clone https://github.com/barrontang/searxng-tool-for-openclaw.git ~/.openclaw/extensions/searxng-tool-for-openclaw
 ```
 
-### Option 2: clone into a workspace-local OpenClaw extensions folder
+### Option 4: clone into a workspace-local OpenClaw extensions folder
 
 ```bash
 git clone https://github.com/barrontang/searxng-tool-for-openclaw.git .openclaw/extensions/searxng-tool-for-openclaw
@@ -131,6 +149,35 @@ If you use a different tool profile, keep `searxng-tool` inside `tools.alsoAllow
 openclaw config validate
 openclaw gateway restart
 ```
+
+---
+
+## Publish targets
+
+### Publish to npm
+
+```bash
+npm publish
+```
+
+The package includes `openclaw.extensions`, the plugin manifest, and an executable `bin`, so it is ready for `openclaw plugins install <npm-spec>` and `npx searxng-tool-for-openclaw install`.
+
+### Publish to ClawHub
+
+Use the dedicated `skills/searxng-tool-for-openclaw/` folder when publishing to ClawHub. Publishing the mixed repo root can fail because the CLI's local file scan is stricter than the web import flow.
+
+At the moment, the public ClawHub service is compatible with `clawhub@0.6.1` for publishing. `clawhub@0.7.0` currently returns an `acceptLicenseTerms` payload validation error.
+
+```bash
+npx clawhub@0.6.1 publish /home/barron/searxng-tool-for-openclaw/skills/searxng-tool-for-openclaw \
+  --slug searxng-tool-for-openclaw \
+  --name "SearXNG Tool for OpenClaw" \
+  --version 0.1.0 \
+  --tags latest,openclaw,search \
+  --changelog "Initial ClawHub release"
+```
+
+ClawHub publishes the documentation and install metadata bundle. The actual OpenClaw plugin installation still happens through npm or the included `npx` installer.
 
 ---
 

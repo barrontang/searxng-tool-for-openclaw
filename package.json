@@ -2,6 +2,10 @@
   "name": "searxng-tool-for-openclaw",
   "version": "0.1.0",
   "type": "module",
+  "main": "./index.ts",
+  "bin": {
+    "searxng-tool-for-openclaw": "./bin/install.mjs"
+  },
   "description": "OpenClaw plugin that adds a SearXNG-powered web search tool with no search API keys and no per-query cost.",
   "keywords": [
     "openclaw",
@@ -20,6 +24,20 @@
     "url": "https://github.com/barrontang/searxng-tool-for-openclaw/issues"
   },
   "license": "MIT",
+  "files": [
+    "bin",
+    "index.ts",
+    "openclaw.plugin.json",
+    "README.md",
+    "SKILL.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "openclaw": {
     "extensions": [
       "./index.ts"
